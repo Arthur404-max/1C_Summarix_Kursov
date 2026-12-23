@@ -103,12 +103,17 @@
 			<Role>Администратор</Role>
 			<CommonModule>КаналTelegram</CommonModule>
 			<CommonModule>Суммарикс</CommonModule>
+			<CommonModule>СуммариксВызовСервера</CommonModule>
+			<CommonModule>СуммариксДемо</CommonModule>
+			<ScheduledJob>ЕжедневнаяСводка</ScheduledJob>
+			<ScheduledJob>ОбработкаКомандБота</ScheduledJob>
 			<Constant>ПоследнийИдентификаторОбновления</Constant>
 			<Constant>ТокенTelegram</Constant>
 			<Catalog>Клиенты</Catalog>
 			<Catalog>ПолучателиОтчетов</Catalog>
 			<Catalog>Товары</Catalog>
 			<Document>Продажа</Document>
+			<DataProcessor>ТестОтправки</DataProcessor>
 			<AccumulationRegister>Продажи</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>

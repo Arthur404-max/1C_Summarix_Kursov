@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ПолучателиОтчетов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Продажа</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.Продажи</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.ТестОтправки</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

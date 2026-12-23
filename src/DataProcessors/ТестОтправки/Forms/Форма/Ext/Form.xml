@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data/composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ПолеТокенСтатус" id="1">
+			<DataPath>ТокенЗаполнен</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус токена Telegram</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПолеТокенСтатусКонтекстноеМеню" id="101"/>
+			<ExtendedTooltip name="ПолеТокенСтатусРасширеннаяПодсказка" id="201"/>
+		</InputField>
+		<InputField name="ПолеНовыйТокен" id="2">
+			<DataPath>НовыйТокен</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новый токен (@BotFather)</v8:content>
+				</v8:item>
+			</Title>
+			<PasswordMode>true</PasswordMode>
+			<ContextMenu name="ПолеНовыйТокенКонтекстноеМеню" id="102"/>
+			<ExtendedTooltip name="ПолеНовыйТокенРасширеннаяПодсказка" id="202"/>
+		</InputField>
+		<Button name="КнопкаСохранитьТокен" id="3">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.СохранитьТокен</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить токен</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаСохранитьТокенРасширеннаяПодсказка" id="203"/>
+		</Button>
+		<Button name="КнопкаПроверитьСвязь" id="4">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПроверитьTelegram</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить связь с Telegram</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаПроверитьСвязьРасширеннаяПодсказка" id="204"/>
+		</Button>
+		<Button name="КнопкаДемоДанные" id="5">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗаполнитьТестДанные</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать тестовые продажи (10 дней)</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаДемоДанныеРасширеннаяПодсказка" id="205"/>
+		</Button>
+		<Button name="КнопкаОтправитьСводку" id="6">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ОтправитьТест</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить сводку за сегодня</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаОтправитьСводкуРасширеннаяПодсказка" id="206"/>
+		</Button>
+		<Button name="КнопкаПроверитьКоманды" id="7">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПроверитьВходящиеКоманды</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обработать входящие команды</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаПроверитьКомандыРасширеннаяПодсказка" id="207"/>
+		</Button>
+		<Button name="КнопкаПроверитьСценарии" id="8">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗапуститьПроверкуСценариев</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить сценарии MVP</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КнопкаПроверитьСценарииРасширеннаяПодсказка" id="208"/>
+		</Button>
+		<InputField name="ПолеРезультат" id="9">
+			<DataPath>РезультатВывода</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Протокол выполнения</v8:content>
+				</v8:item>
+			</Title>
+			<Height>12</Height>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="ПолеРезультатКонтекстноеМеню" id="109"/>
+			<ExtendedTooltip name="ПолеРезультатРасширеннаяПодсказка" id="209"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ТестОтправки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТокенЗаполнен" id="2">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НовыйТокен" id="3">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>120</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РезультатВывода" id="4">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СохранитьТокен" id="1">
+			<Action>СохранитьТокен</Action>
+		</Command>
+		<Command name="ПроверитьTelegram" id="2">
+			<Action>ПроверитьTelegram</Action>
+		</Command>
+		<Command name="ЗаполнитьТестДанные" id="3">
+			<Action>ЗаполнитьТестДанные</Action>
+		</Command>
+		<Command name="ОтправитьТест" id="4">
+			<Action>ОтправитьТест</Action>
+		</Command>
+		<Command name="ПроверитьВходящиеКоманды" id="5">
+			<Action>ПроверитьВходящиеКоманды</Action>
+		</Command>
+		<Command name="ЗапуститьПроверкуСценариев" id="6">
+			<Action>ЗапуститьПроверкуСценариев</Action>
+		</Command>
+	</Commands>
+</Form>
