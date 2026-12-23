@@ -104,6 +104,8 @@
 			<Catalog>Клиенты</Catalog>
 			<Catalog>ПолучателиОтчетов</Catalog>
 			<Catalog>Товары</Catalog>
+			<Document>Продажа</Document>
+			<AccumulationRegister>Продажи</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
