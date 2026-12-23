@@ -101,6 +101,9 @@
 			<Language>Русский</Language>
 			<Subsystem>Суммарикс</Subsystem>
 			<Role>Администратор</Role>
+			<CommonModule>КаналTelegram</CommonModule>
+			<Constant>ПоследнийИдентификаторОбновления</Constant>
+			<Constant>ТокенTelegram</Constant>
 			<Catalog>Клиенты</Catalog>
 			<Catalog>ПолучателиОтчетов</Catalog>
 			<Catalog>Товары</Catalog>
