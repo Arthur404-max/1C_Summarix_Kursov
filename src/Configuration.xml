@@ -101,6 +101,9 @@
 			<Language>Русский</Language>
 			<Subsystem>Суммарикс</Subsystem>
 			<Role>Администратор</Role>
+			<Catalog>Клиенты</Catalog>
+			<Catalog>ПолучателиОтчетов</Catalog>
+			<Catalog>Товары</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
