@@ -1,0 +1,21 @@
+# Временная информационная база и логи сборки 1С
+build_ib/
+build_logs/
+*.1CD
+*.cfl
+*.lgf
+*.lgp
+
+# Секреты и переменные окружения
+.env
+*.env
+*token*
+
+# Временные файлы Python и Office
+__pycache__/
+*.pyc
+~$*.docx
+~$*.xlsx
+~$*.pptx
+_scripts/
+_render/
